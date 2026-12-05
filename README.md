@@ -332,7 +332,5 @@ Based on your answers, I can recommend the most suitable sensors, controller (Ar
 | Correctness         | Gave technically relevant information and suitable suggestions.  | Gave relevant information with practical recommendations. |
 | Token Usage         | Used more tokens when providing detailed explanations.           | Generally used fewer tokens with shorter responses.       |
 
-
 ## RESULT:
-
 Thus, the seven prompt engineering techniques were successfully designed and applied to the Smart Irrigation System use case. The generated responses were compared using ChatGPT and Microsoft copilot and evaluated using the Rubric Method. The experiment demonstrated how different prompting techniques improve the quality and effectiveness of AI-generated responses.
